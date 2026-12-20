@@ -16,11 +16,12 @@ I’m **Waris**, a designer and developer based in **Japan**. I build AI-powered
 
 I care about the whole journey: the idea, the interface, the code, and the small details that make a product feel human. Clear typography. Fast interactions. Language support that belongs there from day one.
 
-**Currently exploring:** useful AI interfaces, multilingual search, and playful ways to learn.
+> ✦ **Currently exploring:** useful AI interfaces · multilingual search · playful ways to learn.
 
 <br />
 
-## A few things I’m building
+## ✦ What I'm building
+Four projects where code, culture, and curiosity meet.
 
 <table>
 <tr>
@@ -53,7 +54,7 @@ I care about the whole journey: the idea, the interface, the code, and the small
 </tr>
 </table>
 
-## My everyday toolkit
+## ◈ My everyday toolkit
 
 | Layer | Tools I enjoy |
 | :--- | :--- |
@@ -74,7 +75,7 @@ I care about the whole journey: the idea, the interface, the code, and the small
 
 <br />
 
-## Have something interesting in mind?
+## ↗ Have something interesting in mind?
 
 I’m open to collaborations in **AI, multilingual technology, education, and cultural products**.
 
